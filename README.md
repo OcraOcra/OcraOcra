@@ -7,7 +7,7 @@
       <p>I turn unstructured public records, survey data, and transactional logs into actionable insights for institutional research and fraud operations.</p>
     </td>
     <td width="35%" align="center" valign="center">
-      <img src="IMG_7201.PNG" alt="Firma Artística - Marco Artavia" width="280" />
+      <img src="OCRA.png" alt="Firma Artística - Marco Artavia" width="280" />
     </td>
   </tr>
 </table>
