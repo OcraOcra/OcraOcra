@@ -18,9 +18,6 @@
   <a href="https://www.linkedin.com/in/marco-artaviap">
     <img src="https://img.shields.io/badge/LinkedIn-marco--artaviap-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:marcoj1805@gmail.com">
-    <img src="https://img.shields.io/badge/Email-marcoj1805%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
   <img src="https://img.shields.io/badge/Location-San%20Jos%C3%A9%2C%20Costa%20Rica-2EA44F?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
 </p>
 
