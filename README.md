@@ -9,19 +9,19 @@
       <p>Enfocado en transformar registros públicos no estructurados, microdatos de encuestas y registros transaccionales en conjuntos de datos reproducibles, información geoespacial y flujos de trabajo analíticos automatizados.</p>
     </td>
     <td width="40%" align="center" valign="center">
-      <img src="OCRA.png" alt="Firma Artística - Marco Artavia" width="200" style="border-radius: 20%;" />
+      <img src="IMG_7201.PNG" alt="Firma Artística - Marco Artavia" width="300" />
     </td>
   </tr>
 </table>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/marco-artaviap">
-    <img src="https://img.shields.io/badge/LinkedIn-marco--artaviap-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-marco--artaviap-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:marcoj1805@gmail.com">
-    <img src="https://img.shields.io/badge/Email-marcoj1805%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-marcoj1805%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Location-San%20Jos%C3%A9%2C%20Costa%20Rica-2EA44F?style=flat" alt="Location" />
+  <img src="https://img.shields.io/badge/Location-San%20Jos%C3%A9%2C%20Costa%20Rica-2EA44F?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
 </p>
 
 ---
