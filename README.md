@@ -20,10 +20,10 @@
 - Available for discussions on: `R`, `Python`, `Geospatial Analysis`, and `Qualitative Coding`.
 
 ### Technical Stack
-- **Data Science:** `R` (tidyverse, sf, FactoMineR) | `Python` (Pandas, NumPy, PyTorch, Selenium)
+- **Data Science:** `R` (tidyverse, sf, FactoMineR, ggplot2) | `Python` (Pandas, NumPy, PyTorch, Selenium)
 - **Data Engineering:** `SQL` | `ETL` | `Web Scraping` | `GitHub Actions (CI/CD)`
 - **AI & NLP:** Text Analysis | `LLM Workflows` (Claude, Gemini) | `Firecrawl`
-- **Quantitative & Spatial:** Multiple Regression | PCA | Choropleth Mapping
+- **Quantitative & Spatial:** Multiple Regression | PCA | Choropleth Mapping | ANOVA | Linear Regression 
 
 ### Featured Projects
 - **Determinants of Cantonal Development in CR:** Integrated IDS 2023, UNDP/INEC indicators, and Cantonal GDP across 84 cantons. Built PCA, multiple linear regression, and choropleth maps in R. [See Repo](https://github.com/OcraOcra/desarrollo-cantonal-cr)
