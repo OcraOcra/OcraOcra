@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="ascii-art.png" alt="Marco Javier Artavia Pacheco - ASCII Profile" width="400" />
+  <img src="IMG_7201.png" alt="Firma Artística - Marco Artavia" width="180" style="border-radius: 20%;" />
 </p>
 
 <p align="center">
