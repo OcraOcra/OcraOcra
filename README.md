@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="IMG_7201.png" alt="Firma Artística - Marco Artavia" width="180" style="border-radius: 20%;" />
+  <img src="IMG_7201.PNG" alt="Firma Artística - Marco Artavia" width="180" style="border-radius: 20%;" />
 </p>
 
 <p align="center">
