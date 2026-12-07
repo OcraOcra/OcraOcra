@@ -3,8 +3,8 @@
     <td width="60%" valign="top">
       <br>
       <h1>Hello, World! 👋</h1>
-      <h2>Soy Marco Artavia</h2>
-      <h3>Mixed-Methods Data Scientist</h3>
+      <h2>Soy Marco Artavia, politólogo y científico de datos en formación </h2>
+      <h3>Mixed-Methods Data Scientist Student </h3>
       <p>Científico de Datos combinando <b>modelado estadístico</b>, <b>ingeniería automatizada de ETL</b>, y <b>análisis cualitativo computacional</b> en <b>R</b> y <b>Python</b>.</p>
       <p>Enfocado en transformar registros públicos no estructurados, microdatos de encuestas y registros transaccionales en conjuntos de datos reproducibles, información geoespacial y flujos de trabajo analíticos automatizados.</p>
     </td>
