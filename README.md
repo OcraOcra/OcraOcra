@@ -9,7 +9,7 @@
       <p>Enfocado en transformar registros públicos no estructurados, microdatos de encuestas y registros transaccionales en conjuntos de datos reproducibles, información geoespacial y flujos de trabajo analíticos automatizados.</p>
     </td>
     <td width="40%" align="center" valign="center">
-      <img src="IMG_7201.PNG" alt="Firma Artística - Marco Artavia" width="200" style="border-radius: 20%;" />
+      <img src="OCRA.PNG" alt="Firma Artística - Marco Artavia" width="200" style="border-radius: 20%;" />
     </td>
   </tr>
 </table>
