@@ -1,6 +1,18 @@
-<p align="center">
-  <img src="IMG_7201.PNG" alt="Firma Artística - Marco Artavia" width="180" style="border-radius: 20%;" />
-</p>
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <br>
+      <h1>Hello, World! 👋</h1>
+      <h2>Soy Marco Artavia</h2>
+      <h3>Mixed-Methods Data Scientist</h3>
+      <p>Científico de Datos combinando <b>modelado estadístico</b>, <b>ingeniería automatizada de ETL</b>, y <b>análisis cualitativo computacional</b> en <b>R</b> y <b>Python</b>.</p>
+      <p>Enfocado en transformar registros públicos no estructurados, microdatos de encuestas y registros transaccionales en conjuntos de datos reproducibles, información geoespacial y flujos de trabajo analíticos automatizados.</p>
+    </td>
+    <td width="40%" align="center" valign="center">
+      <img src="IMG_7201.PNG" alt="Firma Artística - Marco Artavia" width="200" style="border-radius: 20%;" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/marco-artaviap">
