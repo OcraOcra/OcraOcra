@@ -3,7 +3,7 @@
     <td width="65%" valign="top">
       <br>
       <h1>Hello, World! 👋 I'm Marco Artavia</h1>
-      <p><b>Mixed-Methods Data Scientist</b> bridging the gap between social science research and data engineering. I build automated ETL pipelines, statistical models, and text extraction workflows in <b>R</b> and <b>Python</b>.</p>
+      <p><b>Mixed-Methods Data Scientist</b> bridging the gap between social science research and data science I build automated ETL pipelines, statistical models, and text extraction workflows in <b>R</b> and <b>Python</b>.</p>
       <p>I turn unstructured public records, survey data, and transactional logs into actionable insights for institutional research and fraud operations.</p>
     </td>
     <td width="35%" align="center" valign="center">
